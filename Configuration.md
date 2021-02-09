@@ -1,5 +1,5 @@
 Configuration of Idlemail is done using a json configuration file.
-For a complete example configuration file, have a look at `exampleconfig.json`.
+For a complete example configuration file, have a look at [exampleconfig.json](https://github.com/seijikun/idlemail/blob/master/exampleconfig.json).
 
 The overall structure of the configuration file is:
 ```
@@ -36,11 +36,11 @@ The overall structure of the configuration file is:
 Sources are (as the name states), the sources for incoming mails.
 Idlemail currently supports the following source implementations:
 
-* ImapIDLE (`imap_idle`)
+* [[ImapIDLE|Source ImapIDLE]] (`imap_idle`)
 
   Source using the IMAP protocoll with its IDLE extension. (Mail-server notifies us about new mails)
 
-* ImapPoll (`imap_poll`)
+* [[ImapPoll|Source ImapPoll]] (`imap_poll`)
   
   Source using the IMAP protocoll by regularly polling the configured mail server for new mails.
 
@@ -48,11 +48,11 @@ Idlemail currently supports the following source implementations:
 Destinations are (as the name states), the destinations, to which the mails retrieved through the sources should be delivered.
 Idlemail currently supports the following destination implementations:
 
-* Smtp (`smtp`)
+* [[Smtp|Destination Smtp]] (`smtp`)
 
   Destination using the SMTP protocoll to deliver retrieved mails to your mail server.
 
-* Exec (`exec`)
+* [[Exec|Destination Exec]] (`exec`)
 
   Destination that delivers retrieved mails to a local binary on the machine running Idlemail.
 
@@ -63,10 +63,10 @@ However, when a RetryAgent is configured, a mail that fails to send will be stor
 
 Currently implemented RetryAgents are:
 
-* Memory (`memory`)
+* [[Memory|RetryAgent Memory]] (`memory`)
 
   RetryAgent that only stores messages in RAM.
 
-* Filesystem (`filesystem`)
+* [[Memory|RetryAgent Filesystem]] (`filesystem`)
 
   RetryAgent that persists messages in a filesystem folder until they were successfully sent. If Idlemail is restarted, this RetryAgent will restore the previous queue from the filesystm folder.
