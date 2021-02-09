@@ -1,0 +1,12 @@
+This source uses the IMAP protocoll, by regularly polling for new unread mails in the whole source account recursively.
+- Downloaded mails are marked as read
+- Downloaded mails can optionally be deleted from the account
+
+## Configuration parameters
+| Property   | Description                                                                                                                                                                                                                                                             |
+|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `interval` | Interval in seconds with which to poll. (Bear in mind that the IMAP server might terminate and block connections, when polling is done too often). The larger this interval is chosen, the longer the delay between incoming incoming mails and their retrieval can be. |
+| `server`   | Address of the IMAP server to use (domain or IP).                                                                                                                                                                                                                       |
+| `port`     | Port of the IMAP server to use.                                                                                                                                                                                                                                         |
+| `keep`     | If `true`, mark messages as read on the IMAP server, but don't delete them.                                                                                                                                                                                             |
+| `auth`     | Authentification method (See Auth)                                                                                                                                                                                                                                      |
